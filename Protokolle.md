@@ -37,3 +37,4 @@
 * Ansatz: Schalter auf der Rückseite der Karte als Interrupt + RFID pro Spalte
 * Gedanken über Zweitprüfer machen!
 * Form der BA: Inkrementell iterativ arbeiten mit leichtgewichtigen Befragungsprozessen
+* Bachelorarbeit als Dokumentation in einem Prozess im Nachhinein
