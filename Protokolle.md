@@ -38,3 +38,19 @@
 * Gedanken über Zweitprüfer machen!
 * Form der BA: Inkrementell iterativ arbeiten mit leichtgewichtigen Befragungsprozessen
 * Bachelorarbeit als Dokumentation in einem Prozess im Nachhinein
+
+## Besprechung der Gliederung am 05.06.2019
+* Einleitung einzeln ausgliedern
+* Keine Unterkapitel in der Einleitung wenn möglich
+* Weniger Hauptkapitel wenn möglich
+* "Dokumentation" im Titel weglassen, dafür "Prototyp" aufnehmen
+* Kapitel 3 und 4 zusammenpacken -> Vorgehen beschreiben -> Bauen aufeinander auf
+* "Proof of Concept" entfernen, durch Anforderungen (Noch besser: User Stories) ersetzen
+* In 7.6 Alle JIRA APIs kurz listen
+* Sprechendere Überschriften -> Auch für Außenstehende klar, was gemeint ist "Entwurf der Client-Server-Architektur" statt "Architektur"
+* Keine Zielerreichungsdiskussion, sondern eine Diskussion zur Erfüllung der Anforderungen/User Stories
+* Keine neuen Infos im Fazit -> Fazit auslagern und kleiner machen
+* Widerstand beim Button besorgen
+* pullup/pulldown Widerstand
+* Interrupt Service Routine für den Button implementieren -> Verhindert ungewollte Effekte
+* 
