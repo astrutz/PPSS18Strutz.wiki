@@ -53,4 +53,17 @@
 * Widerstand beim Button besorgen
 * pullup/pulldown Widerstand
 * Interrupt Service Routine für den Button implementieren -> Verhindert ungewollte Effekte
-* 
+
+## BA-Exposeabnahme am 18.09.2019
+* Überlegungen treffen wie viele Teams und wie viele Inkremente gemacht werden sollen
+* ISO-Methodik sollte diskutiert werden -> wie genau wird sie verfolgt? Planungsphase ist schon beendet
+* Fazit sollte auch zur Methodik vorhanden sein
+* Ggf. eigene Empirie anstellen -> Wer bei kt mag lieber digitale, wer analoge Boards?
+* Motivation und Problemstellung in Arbeit aufnehmen, ggf. PP zitieren
+* Bisherige Kapitel 1.1 bis 2.2 sollten Grundlagen werden, sowohl Methodik als Technologie
+* Dokumentation erfolgt anhand des Prozesses, also Phase für Phase -> einfacher zu lesen
+* Code sollte nur ins Dokument, wenn es kritische Teile sind -> weniger als noch in PP
+* Architektur sollte auch Erwähnung finden in der Umsetzungen und den Grundlagen
+* Titelworte sollten sich in Gliederungen wieder finden
+* Code sollte Latex-konform formatiert sein diesmal
+* MI-Template in Latex, allerdings Nummerierung beachten -> Einleitung startet mit 1, alles außerhalb mit römischen Zahlen beschreiben (Inhalt/Anhänge etc)
