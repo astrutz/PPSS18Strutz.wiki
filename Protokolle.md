@@ -67,3 +67,9 @@
 * Titelworte sollten sich in Gliederungen wieder finden
 * Code sollte Latex-konform formatiert sein diesmal
 * MI-Template in Latex, allerdings Nummerierung beachten -> Einleitung startet mit 1, alles außerhalb mit römischen Zahlen beschreiben (Inhalt/Anhänge etc)
+
+## Fragen für den 19.11
+* Kompletter Sourcecode in den Anhang?
+* Alle Exemplare ins Amt?
+* PDF nur ins Amt?
+* Kolloqium? Wer macht den Termin?
