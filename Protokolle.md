@@ -68,8 +68,16 @@
 * Code sollte Latex-konform formatiert sein diesmal
 * MI-Template in Latex, allerdings Nummerierung beachten -> Einleitung startet mit 1, alles außerhalb mit römischen Zahlen beschreiben (Inhalt/Anhänge etc)
 
-## Fragen für den 19.11
-* Kompletter Sourcecode in den Anhang?
-* Alle Exemplare ins Amt?
-* PDF nur ins Amt?
-* Kolloqium? Wer macht den Termin?
+## BA Jour fixe am 19.11
+* Spezifischere Überschriften für Entwicklungszyklen (Kernfunktionalitäten)
+* Hauptüberschriften generell sprechender gestalten
+* Unterschied zwischen nutzerzentriert und menschzentriert darstellen, bzw. erklären
+* Vorhersehbarkeit der Zyklen in Fazit dokumentieren
+* Steuerbarkeit etc. -> Bezug zwischen Theorie und Anforderung erstellen
+* Unteraufgaben evtl. als virtuelle Stacks? -> Ausblick oder Evaluation
+* Prüfungsamt fragen stellen
+** CD-ROM oder Stick?
+** 2.12 ist inkludiert?
+* Einleitung startet mit Seite 1 -> in Latex ändern
+* Kein ganzer Sourcecode in Schriftstück, Repo anhängen
+* GANZ WICHTIG: ALLES AUF BEGRÜNDUNG PRÜFEN
