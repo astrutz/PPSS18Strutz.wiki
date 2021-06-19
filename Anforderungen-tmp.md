@@ -1,1 +1,1 @@
-n
+### Visualisierung von "geretteten" Lebensmitteln, in Bezug auf eigenes Dorf o.ä.
