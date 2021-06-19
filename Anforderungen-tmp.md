@@ -2,6 +2,7 @@
 
 * Einfache Auflistung (Statistik)
 * Filterung, Suche und Eingrenzung von Statistik
+* Vergleichsdarstellung (entspricht 2 Mittagessen)
 * Grafische Visualisierung
 * Interaktion mit Visualisierung
 * Visualisierung im Vergleich mit anderen Personen in der Umgebung
