@@ -1,11 +1,11 @@
 ### Visualisierung von "geretteten" Lebensmitteln, in Bezug auf eigenes Dorf o.ä.
 
-* Einfache Auflistung (Statistik)
-* Filterung, Suche und Eingrenzung von Statistik
-* Vergleichsdarstellung (entspricht 2 Mittagessen)
-* Grafische Visualisierung
-* Interaktion mit Visualisierung
-* Visualisierung im Vergleich mit anderen Personen in der Umgebung
+* Das System muss dem Nutzer eine Auflistung der verschwendeten und nicht verschwendeten Lebensmitteln in Form einer Statistik anzeigen.
+* Das System sollte Möglichkeiten zur Filterung, Suche und Eingrenzung der Statistik bereitstellen.
+* Das System sollte eine Vergleichsdarstellung bereitstellen, die die eigene Verschwendung und Einsparung in Form von Mahlzeiten o.ä. visualisiert.
+* Das System muss dem Nutzer die eigene Statistik in Form eines Diagramms anzeigen.
+* Das System sollte Möglichkeiten zur Interaktion mit dem Diagramm bereitstellen.
+* Das System sollte eine Vergleichsdarstellung bereitstellen, die die eigene Verschwendung und Einsparung mit anderen Nutzern in der Umgebung vergleicht.
 
 ### Qualitative Anforderungen
 * Die Benutzeroberfläche muss ohne großes technisches Vorwissen verstanden werden können.
